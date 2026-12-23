@@ -1,0 +1,26 @@
+[
+  {
+    "VulnerabilityID": "CVE-2026-124747",
+    "PkgName": "busybox",
+    "Severity": "HIGH",
+    "FixedVersion": "1.38.0-r12"
+  },
+  {
+    "VulnerabilityID": "CVE-2026-124747",
+    "PkgName": "busybox-binsh",
+    "Severity": "HIGH",
+    "FixedVersion": "1.38.0-r12"
+  },
+  {
+    "VulnerabilityID": "CVE-2026-119586",
+    "PkgName": "sqlite-libs",
+    "Severity": "HIGH",
+    "FixedVersion": "3.54.1-r1"
+  },
+  {
+    "VulnerabilityID": "CVE-2026-124747",
+    "PkgName": "ssl_client",
+    "Severity": "HIGH",
+    "FixedVersion": "1.38.0-r12"
+  }
+]

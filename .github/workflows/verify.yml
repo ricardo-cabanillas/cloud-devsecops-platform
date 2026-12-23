@@ -1,0 +1,19 @@
+name: Verify release sources
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          bash -n release.sh
+          python3 -m compileall -q app.py verify.py monitor.py figure.py
+          python3 figure.py
+          git diff --exit-code -- diagram.svg
+          docker build -t local/reader:ci .
+          test "$(docker inspect --format '{{.Config.User}}' local/reader:ci)" = '10001:10001'

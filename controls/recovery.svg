@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1620" viewBox="0 0 1440 1620" font-family="Segoe UI,Arial,sans-serif">
+<marker id="a006B62" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#006B62"/></marker>
+<marker id="aA7361D" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#A7361D"/></marker>
+<marker id="a0B2238" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#0B2238"/></marker>
+<rect x="0" y="0" width="1440" height="1620" fill="#EDF3F7" rx="0" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1440" height="251" fill="#0B2238" rx="0" stroke="none" stroke-width="2"/>
+<text x="58" y="64" fill="#87EDDC" font-size="26" font-weight="600">RICARDO CABANILLAS    /    DEVSECOPS     •     LOCAL KUBERNETES</text>
+<text x="55" y="153" fill="white" font-size="82" font-weight="700">A ready pod returning 503s</text>
+<text x="59" y="214" fill="#D0E0EC" font-size="38" font-weight="400">Release policy, workload identity and automated rollback</text>
+<rect x="44" y="280" width="1352" height="335" fill="white" rx="25" stroke="#D2DFE9" stroke-width="2"/>
+<text x="79" y="335" fill="#006B62" font-size="29" font-weight="700">01    /    IMAGE REVIEW     •     TRIVY + COSIGN</text>
+<rect x="79" y="368" width="363" height="126" fill="#FFE8E0" rx="18" stroke="none" stroke-width="2"/>
+<text x="103" y="419" fill="#A7361D" font-size="35" font-weight="700">Base image</text>
+<text x="103" y="464" fill="#A7361D" font-size="27" font-weight="400">4 high findings</text>
+<rect x="539" y="368" width="363" height="126" fill="#EBF1F8" rx="18" stroke="none" stroke-width="2"/>
+<text x="563" y="419" fill="#0B2238" font-size="35" font-weight="700">Rebuild</text>
+<text x="563" y="464" fill="#0B2238" font-size="27" font-weight="400">Update packages</text>
+<rect x="999" y="368" width="363" height="126" fill="#D7F5EF" rx="18" stroke="none" stroke-width="2"/>
+<text x="1023" y="419" fill="#006B62" font-size="35" font-weight="700">Candidate</text>
+<text x="1023" y="464" fill="#006B62" font-size="27" font-weight="400">0 high or critical</text>
+<path d="M442 431H531" fill="none" stroke="#006B62" stroke-width="5" stroke-dasharray="none" marker-end="url(#a006B62)"/>
+<path d="M902 431H991" fill="none" stroke="#006B62" stroke-width="5" stroke-dasharray="none" marker-end="url(#a006B62)"/>
+<text x="81" y="560" fill="#0B2238" font-size="32" font-weight="400">Sign the rebuilt archive and verify it before importing it into the cluster.</text>
+<rect x="44" y="644" width="1352" height="337" fill="white" rx="25" stroke="#D2DFE9" stroke-width="2"/>
+<text x="79" y="699" fill="#006B62" font-size="29" font-weight="700">02    /    RELEASE POLICY     •     TWO SEPARATE CHECKS</text>
+<rect x="79" y="732" width="601" height="126" fill="#EBF1F8" rx="18" stroke="none" stroke-width="2"/>
+<text x="103" y="783" fill="#0B2238" font-size="35" font-weight="700">OPA exception test</text>
+<text x="103" y="828" fill="#0B2238" font-size="27" font-weight="400">Synthetic finding  /  6 s approval</text>
+<rect x="760" y="732" width="602" height="126" fill="#EBF1F8" rx="18" stroke="none" stroke-width="2"/>
+<text x="784" y="783" fill="#0B2238" font-size="35" font-weight="700">Kubernetes admission</text>
+<text x="784" y="828" fill="#0B2238" font-size="27" font-weight="400">Server-side policy  /  dispatch namespace</text>
+<path d="M115 858V916" fill="none" stroke="#A7361D" stroke-width="5" stroke-dasharray="none" marker-end="url(#aA7361D)"/>
+<path d="M795 858V916" fill="none" stroke="#A7361D" stroke-width="5" stroke-dasharray="none" marker-end="url(#aA7361D)"/>
+<text x="147" y="925" fill="#A7361D" font-size="32" font-weight="600">Expired approval denied</text>
+<text x="827" y="925" fill="#A7361D" font-size="32" font-weight="600">Privilege escalation denied</text>
+<rect x="44" y="1010" width="1352" height="381" fill="white" rx="25" stroke="#D2DFE9" stroke-width="2"/>
+<text x="79" y="1065" fill="#006B62" font-size="29" font-weight="700">03    /    RUNTIME     •     READER DEPLOYMENT</text>
+<rect x="79" y="1102" width="363" height="126" fill="#EBF1F8" rx="18" stroke="none" stroke-width="2"/>
+<text x="103" y="1153" fill="#0B2238" font-size="35" font-weight="700">HTTP client</text>
+<text x="103" y="1198" fill="#0B2238" font-size="27" font-weight="400">ClusterIP service</text>
+<rect x="539" y="1102" width="363" height="126" fill="#0B2238" rx="18" stroke="none" stroke-width="2"/>
+<text x="563" y="1153" fill="white" font-size="35" font-weight="700">Reader pod</text>
+<text x="563" y="1198" fill="white" font-size="27" font-weight="400">TCP probe passes</text>
+<rect x="999" y="1102" width="363" height="126" fill="#D7F5EF" rx="18" stroke="none" stroke-width="2"/>
+<text x="1023" y="1153" fill="#006B62" font-size="35" font-weight="700">Vault KV</text>
+<text x="1023" y="1198" fill="#006B62" font-size="27" font-weight="400">JWT authentication</text>
+<path d="M442 1165H532" fill="none" stroke="#006B62" stroke-width="5" stroke-dasharray="none" marker-end="url(#a006B62)"/>
+<path d="M902 1165H992" fill="none" stroke="#A7361D" stroke-width="5" stroke-dasharray="10 7" marker-end="url(#aA7361D)"/>
+<path d="M261 1228V1312H712V1236" fill="none" stroke="#006B62" stroke-width="5" stroke-dasharray="none" marker-end="url(#a006B62)"/>
+<text x="286" y="1293" fill="#006B62" font-size="30" font-weight="600">3 × 503 → undo</text>
+<text x="771" y="1294" fill="#A7361D" font-size="31" font-weight="600">Fault: wrong Vault address</text>
+<text x="771" y="1340" fill="#0B2238" font-size="30" font-weight="400">Restore previous pod template</text>
+<rect x="0" y="1420" width="1440" height="200" fill="#0B2238" rx="0" stroke="none" stroke-width="2"/>
+<text x="62" y="1517" fill="#87EDDC" font-size="65" font-weight="700">3.56 s</text>
+<text x="62" y="1574" fill="white" font-size="30" font-weight="400">Undo to verified 200</text>
+<text x="580" y="1517" fill="#87EDDC" font-size="65" font-weight="700">20/20</text>
+<text x="580" y="1574" fill="white" font-size="30" font-weight="400">Recovery probes</text>
+<text x="1020" y="1517" fill="#87EDDC" font-size="65" font-weight="700">0/100</text>
+<text x="1020" y="1574" fill="white" font-size="30" font-weight="400">Rotation errors</text>
+</svg>

@@ -1,0 +1,63 @@
+{
+  "admission": {
+    "privileged": "denied",
+    "identity_swap": "denied",
+    "control": "allowed"
+  },
+  "fixture_decisions": {
+    "approved": true,
+    "other_image": false,
+    "critical": false,
+    "patch_available": false,
+    "self_approval": false,
+    "production": false,
+    "no_compensating_control": false,
+    "expired": false
+  },
+  "http_batches": [
+    [
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    [
+      503,
+      503,
+      503
+    ],
+    [
+      200
+    ],
+    [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ]
+  ],
+  "baseline_200": 5,
+  "ready_during_fault": 1,
+  "consecutive_503": 3,
+  "undo_to_verified_200_s": 3.56,
+  "change_to_verified_200_s": 8.07,
+  "recovery_200": 20,
+  "original_template_restored": true,
+  "utc": "2026-12-23T18:35:33.712236+00:00"
+}

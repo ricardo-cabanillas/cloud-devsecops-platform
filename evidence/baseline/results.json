@@ -1,0 +1,13 @@
+{
+  "wrong_subject_http": 400,
+  "wrong_audience_http": 400,
+  "other_path_http": 403,
+  "expired_http": 403,
+  "privileged_rejected": true,
+  "rbac_checks": 3,
+  "network_isolation": true,
+  "v1": 45,
+  "v2": 55,
+  "rotation_errors": 0,
+  "vault_audit_errors": 4
+}

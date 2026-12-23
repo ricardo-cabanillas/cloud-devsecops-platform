@@ -1,0 +1,138 @@
+{
+  "title": "Release controls | Last completed run",
+  "uid": "release-test",
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Reads before rotation",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "release"
+      },
+      "targets": [
+        {
+          "expr": "release_test_v1",
+          "instant": true,
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "Reads after rotation",
+      "gridPos": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "release"
+      },
+      "targets": [
+        {
+          "expr": "release_test_v2",
+          "instant": true,
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "stat",
+      "title": "Failed reads",
+      "gridPos": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "release"
+      },
+      "targets": [
+        {
+          "expr": "release_test_rotation_errors",
+          "instant": true,
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "stat",
+      "title": "Vault audit errors",
+      "gridPos": {
+        "x": 0,
+        "y": 6,
+        "w": 8,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "release"
+      },
+      "targets": [
+        {
+          "expr": "release_test_vault_audit_errors",
+          "instant": true,
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "stat",
+      "title": "RBAC checks",
+      "gridPos": {
+        "x": 8,
+        "y": 6,
+        "w": 8,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "release"
+      },
+      "targets": [
+        {
+          "expr": "release_test_rbac_checks",
+          "instant": true,
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "stat",
+      "title": "Scan and signature checks (ms)",
+      "gridPos": {
+        "x": 16,
+        "y": 6,
+        "w": 8,
+        "h": 6
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "release"
+      },
+      "targets": [
+        {
+          "expr": "release_test_scan_sign_verify_ms",
+          "instant": true,
+          "refId": "A"
+        }
+      ]
+    }
+  ]
+}

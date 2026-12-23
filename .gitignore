@@ -1,0 +1,6 @@
+*.key
+*.pem
+.env
+.work/
+__pycache__/
+*.token

@@ -1,0 +1,14 @@
+{
+  "role_type": "jwt",
+  "user_claim": "sub",
+  "bound_audiences": ["https://vault.example.org"],
+  "bound_subject": "repo:OWNER/cloud-devsecops-platform:environment:production",
+  "bound_claims": {
+    "repository_id": "REPLACE_WITH_NUMERIC_ID",
+    "ref": "refs/heads/main",
+    "workflow_ref": "OWNER/cloud-devsecops-platform/.github/workflows/release.yml@refs/heads/main"
+  },
+  "token_policies": ["release-only"],
+  "token_no_default_policy": true,
+  "token_explicit_max_ttl": 120
+}

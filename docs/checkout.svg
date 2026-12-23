@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="1640" viewBox="0 0 1440 1640" font-family="Segoe UI,Arial,sans-serif"><title id="title">Checkout recovery after a release</title><desc id="desc">Local Vault read failure and rollback above a proposed payment flow that reconciles uncertain authorizations before retrying.</desc>
+<marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 0 10Z" fill="#006b60"/></marker>
+<marker id="stop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 0 10Z" fill="#ac3b20"/></marker>
+<rect x="0" y="0" width="1440" height="1640" rx="0" fill="#eaf1f5"/>
+<rect x="0" y="0" width="1440" height="278" rx="0" fill="#102942"/>
+<text x="60" y="68" font-size="27" fill="#8bf0d4" font-weight="600">RICARDO CABANILLAS     /     CLOUD ENGINEERING     +     DEVSECOPS</text>
+<text x="57" y="164" font-size="83" fill="white" font-weight="700">Checkout after a rollback</text>
+<text x="60" y="231" font-size="43" fill="#d3e7f5" font-weight="400">The API is back. Did the payment go through?</text>
+<rect x="44" y="312" width="1352" height="542" rx="20" fill="white"/>
+<text x="82" y="377" font-size="30" fill="#006b60" font-weight="700">01     /     MEASURED     •     LOCAL KUBERNETES</text>
+<rect x="82" y="425" width="355" height="134" rx="20" fill="#edf3f8"/>
+<text x="106" y="477" font-size="35" fill="#102942" font-weight="700">HTTP client</text>
+<text x="106" y="523" font-size="28" fill="#102942" font-weight="400">ClusterIP service</text>
+<rect x="535" y="425" width="365" height="134" rx="20" fill="#102942"/>
+<text x="559" y="477" font-size="35" fill="white" font-weight="700">Reader pod</text>
+<text x="559" y="523" font-size="28" fill="white" font-weight="400">TCP check passed</text>
+<rect x="998" y="425" width="358" height="134" rx="20" fill="#ffe7df"/>
+<text x="1022" y="477" font-size="35" fill="#ac3b20" font-weight="700">Vault endpoint</text>
+<text x="1022" y="523" font-size="28" fill="#ac3b20" font-weight="400">Wrong address</text>
+<path d="M437 492H528" stroke="#006b60" stroke-width="5" fill="none" marker-end="url(#ok)"/>
+<path d="M900 492H991" stroke="#ac3b20" stroke-width="5" fill="none" marker-end="url(#stop)"/>
+<path d="M250 559V652H710V566" stroke="#006b60" stroke-width="5" fill="none" marker-end="url(#ok)"/>
+<text x="277" y="632" font-size="31" fill="#006b60" font-weight="600">3 × 503   →   Roll back</text>
+<text x="815" y="622" font-size="30" fill="#102942" font-weight="600">Previous configuration restored</text>
+<text x="815" y="666" font-size="29" fill="#102942" font-weight="400">Synthetic secret read succeeds</text>
+<rect x="80" y="711" width="1280" height="105" rx="20" fill="#d7f5ee"/>
+<text x="108" y="777" font-size="44" fill="#006b60" font-weight="700">3.56 s</text>
+<text x="260" y="773" font-size="31" fill="#006b60" font-weight="600">from undo to first verified 200</text>
+<text x="805" y="777" font-size="44" fill="#006b60" font-weight="700">20/20</text>
+<text x="965" y="773" font-size="29" fill="#006b60" font-weight="600">recovery checks passed</text>
+<rect x="44" y="889" width="1352" height="575" rx="20" fill="white"/>
+<text x="82" y="956" font-size="30" fill="#006b60" font-weight="700">02     /     PROPOSED     •     PAYMENT RECOVERY</text>
+<text x="82" y="1033" font-size="48" fill="#102942" font-weight="700">Could the processor have received the request?</text>
+<path d="M715 1065V1090H380V1131" stroke="#006b60" stroke-width="5" fill="none" marker-end="url(#ok)"/>
+<path d="M715 1065V1090H1055V1131" stroke="#ac3b20" stroke-width="5" fill="none" marker-end="url(#stop)"/>
+<rect x="81" y="1140" width="609" height="275" rx="20" fill="#e1f5ef"/>
+<rect x="737" y="1140" width="620" height="275" rx="20" fill="#ffede6"/>
+<text x="109" y="1195" font-size="34" fill="#006b60" font-weight="700">NO   /   Confirmed unsent</text>
+<text x="765" y="1195" font-size="34" fill="#ac3b20" font-weight="700">YES OR UNKNOWN</text>
+<text x="109" y="1259" font-size="31" fill="#102942" font-weight="400">Pause the rollout.</text>
+<text x="109" y="1312" font-size="31" fill="#102942" font-weight="400">Restore the working configuration.</text>
+<text x="109" y="1365" font-size="31" fill="#102942" font-weight="400">Verify before resuming checkout.</text>
+<text x="765" y="1259" font-size="31" fill="#102942" font-weight="400">Keep the same attempt ID.</text>
+<text x="765" y="1312" font-size="31" fill="#102942" font-weight="400">Check the provider’s records.</text>
+<text x="765" y="1365" font-size="31" fill="#102942" font-weight="400">Reconcile before another charge.</text>
+<rect x="0" y="1500" width="1440" height="140" rx="0" fill="#102942"/>
+<text x="61" y="1585" font-size="34" fill="white" font-weight="600">Test scope   /   One cluster node, synthetic reads, no payment traffic.</text>
+</svg>
